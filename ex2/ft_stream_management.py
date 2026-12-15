@@ -70,7 +70,8 @@ def read_file(fichier: str) -> None:
                 print(f"Saving data to '{new_name}'")
                 print(f"Data saved in file '{new_name}'.")
             except OSError as e:
-                print(f"[STDERR] Error creating new file: {e}", file=sys.stderr)
+                print(f"[STDERR] Error creating new file: {e}",
+                      file=sys.stderr)
             finally:
                 if out_file is not None:
                     out_file.close()
